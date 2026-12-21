@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0258-add-digits](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1903-largest-odd-number-in-string](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -74,10 +75,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0509-fibonacci-number) |
 ## Linked List
 |  |
 | ------- |
@@ -94,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0206-reverse-linked-list) |
+| [0509-fibonacci-number](https://github.com/aartimalik456/Leet-Code-Solutions/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
